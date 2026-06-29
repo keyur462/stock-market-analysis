@@ -1,0 +1,19 @@
+project:
+  name: Stock Market Analysis
+
+data:
+  ticker: AAPL
+  start_date: "2020-01-01"
+  end_date: "2025-01-01"
+  interval: "1d"
+
+model:
+  target: Close
+  test_size: 0.2
+  random_state: 42
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  models: models
+  results: results
