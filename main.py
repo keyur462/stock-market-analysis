@@ -45,6 +45,5 @@ def main():
 
     save_processed_data(df, ticker)
 
-
 if __name__ == "__main__":
     main()
