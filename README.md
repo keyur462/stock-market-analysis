@@ -420,7 +420,6 @@ assets/model_comparison.png
 ```
 
 ---
-
 # 🤝 Contributing
 
 Contributions are welcome.
