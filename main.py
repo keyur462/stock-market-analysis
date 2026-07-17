@@ -5,10 +5,9 @@ from src.data.download_data import download_stock_data
 from src.data.preprocess_data import load_data, save_processed_data
 from src.features.feature_engineering import create_features
 from src.models.prepare_data import prepare_training_data
-from src.models.benchmark_ml import benchmark_models
+from src.models.benchmark_ml import benchmark_models  
 
 def main():
-
     config = load_config()
 
     ticker = config["data"]["ticker"]
